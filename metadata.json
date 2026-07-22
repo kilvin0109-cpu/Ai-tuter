@@ -1,0 +1,6 @@
+{
+  "name": "AI Student Learning Hub",
+  "description": "An AI-powered cross-platform learning platform with AI chat tutor, math solver, quizzes, flashcards, study analytics, and Flutter/Firebase architecture resources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
